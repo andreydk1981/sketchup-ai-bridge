@@ -1,0 +1,18 @@
+{
+  "name": "SketchUp AI Bridge",
+  "purpose": "Start and inspect a local SketchUp MCP bridge without Ruby Console",
+  "instructions": "AGENTS.md",
+  "installation": ["python", "install.py"],
+  "installation_instructions": "INSTALL.md",
+  "platforms": ["Windows", "macOS"],
+  "ui": "Extensions > AI Bridge - Local SketchUp",
+  "status_command": ["python", "launcher.py", "status"],
+  "start_command": ["python", "launcher.py", "start"],
+  "working_directory": "repository root",
+  "multiple_instances": "Append --pid with a PID returned by status",
+  "mcp_entry_tool": "model_info",
+  "required_model_binding": ["session_id", "model_token", "expected_path"],
+  "timeout_recovery_tool": "job_status",
+  "automatic_bridge_start": false,
+  "runtime_directory": "var/launcher"
+}
